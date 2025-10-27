@@ -1,0 +1,115 @@
+header {
+   background-color:green;
+    text-align: center;
+    display: flex;
+    padding: 10px 20px;
+    flex-direction: inherit;
+    color:white;
+    justify-content: center;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(../assets/images/football.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav ul{
+    justify-content: center;
+    margin: 0;
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: aqua;
+}
+.gallery {
+    display: flex;
+    gap: 4rem;
+}
+.item img{
+    border-radius: .5rem;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+    position: relative;
+    bottom: 0;
+
+}
+#input{
+    border: 2px pink;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 20px;
+text-align: center;
+color:yellow;
+background-color:pink;
+}
+button{
+    background-color:purple;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hoover{
+    background-color: violet;
+    color: white;
+}
+.night{
+    color: hotpink;
+    font-weight: bold;
+}
+.time{
+    color:yellow;
+    font-weight: bold;
+    text-align: center;
+}
+.real{
+    color: yellow;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+}
+.real ol{
+    list-style: none;
+    text-align: left;
+    border-radius: 15px;
+    text-decoration: none;
+    list-style: none;
+    background-color: blue;
+    padding: 20px;
+}
+.real h3{
+    text-align: left;
+}
+.happy h3{
+color: yellow;
+text-decoration: underline;
+text-align: center;
+}
+.happy ul{
+    color: white;
+  text-align: center; 
+  list-style: none; 
+}
+html, body{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
